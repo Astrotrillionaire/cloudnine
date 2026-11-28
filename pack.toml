@@ -1,11 +1,11 @@
 name = "Cloud Nine"
-version = "1.2"
+version = "1.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "518ff96867550a62c8a9681d02e0cd2a602d404753f533e4cb5f79ea15329972"
+hash = "890501d78097667e1d299e95f335c8f0f32803f25054c549dc6176ab58a67a69"
 
 [versions]
 minecraft = "1.21.1"
