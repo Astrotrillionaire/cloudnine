@@ -1747,6 +1747,10 @@ file = "config/emi.css"
 hash = "b2fefce8b997851759990d1ec0c71d4be631e435857eb7b19516e4806986ac34"
 
 [[files]]
+file = "config/emicreatecompat-client.toml"
+hash = "12b5513cb788d95146bf77d469b45dd0b7039b3158dd621df0f99f9e1e1379ee"
+
+[[files]]
 file = "config/enchdesc.json"
 hash = "7116b95a9b6797af8db84e410a2ca2fdf6f813461e37cd04bff5af933f31567b"
 
@@ -1888,7 +1892,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b2a18d0ecba2934c99d0594d2dcba861b0de1efe5f5a410a23f7b4e7efce52be"
+hash = "5c00dea9f77bd6dc0de2f69b7e48284dce988577a2c45288b0d80bf53234a626"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -2431,6 +2435,10 @@ file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/restricted_guns.js"
+hash = "86d9f91eb4ccab56e0968adf5d9d138b0e4e514613624f3738755bc34d6044ef"
+
+[[files]]
 file = "kubejs/config/client.json"
 hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
 
@@ -2445,6 +2453,10 @@ hash = "d34a8d446620aa82540e33f6bd4737f192f76d98e353b20d7a19c2669367996c"
 [[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+
+[[files]]
+file = "kubejs/server_scripts/restricted_guns.js"
+hash = "60f2627875706e95ab62f9899b96cbe38fcba0b47a65ced07ac869b32981474f"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -2973,6 +2985,11 @@ metafile = true
 [[files]]
 file = "mods/emi-enchanting.pw.toml"
 hash = "9237b88b063c87c5f4b5a79c5ff8a7c287537f3deabe04027efee8298ac380dd"
+metafile = true
+
+[[files]]
+file = "mods/emi-for-create.pw.toml"
+hash = "09acd0f1cfb4dcb38ae9059f32f3db645539f8c5f23f71865def21726245e661"
 metafile = true
 
 [[files]]
@@ -3511,7 +3528,7 @@ hash = "c82359b36f316faa8d8580cacfe895e90e39ccb442965ce6f1cd2c385e3dca60"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7.txt"
-hash = "9e19d3143b84308adb299576ba0ddcad8df680b3bfb8414e5bc7b5df44cd0c87"
+hash = "9d3717e58a9fd02257c3cb2ba5b9b1a716ba08915bc57025d30975e3788e7a3b"
 
 [[files]]
 file = "shaderpacks/Outdated ComplementaryReimagined_r5.10 + EP_1.11.2.txt"
