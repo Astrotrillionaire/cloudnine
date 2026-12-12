@@ -1,0 +1,2 @@
+#Use eight-sided wheels with eight spokes. Set to false for twelve sides and six spokes.
+blocky_wheels = true

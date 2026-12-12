@@ -1,0 +1,13 @@
+name = "Mystical EMI"
+filename = "emi-mysticalagriculture-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "bb8b4fdfb92e85f11dc9cb78c6df565e655f62db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10038284
+project-id = 1823697

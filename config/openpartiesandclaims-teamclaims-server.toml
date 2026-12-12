@@ -79,3 +79,27 @@
 	#Without FTB Teams this option does nothing. See /teamclaims ftbsync status.
 	#This is read once when the server starts: changing it needs a server restart.
 	ftbTeamsSync = true
+	#Whether PvP is on for players who never switched it with /pvp on|off (and for everybody while
+	#pvpToggleAllowed is false, unless an admin set their switch with /pvp set).
+	#A player can only hurt another player (melee, projectiles, harmful potions, tamed pets) when both have
+	#PvP on, or when the two are in a duel (/pvp duel).
+	pvpDefaultEnabled = true
+	#Whether players may switch their own PvP on and off with /pvp on|off.
+	#When false, every player keeps the state an admin set with /pvp set <player> on|off, or pvpDefaultEnabled,
+	#and the join reminder about /pvp is not shown.
+	pvpToggleAllowed = true
+	#How long (in seconds) after a player dealt or took PvP damage they cannot switch their PvP.
+	#0 = no wait.
+	# Default: 10
+	# Range: 0 ~ 3600
+	pvpToggleCombatCooldownSeconds = 10
+	#Whether members of the same party can hurt each other (still only when both have PvP on).
+	#When false, they can only hurt each other in a duel (/pvp duel). Allies are not affected.
+	partyMemberDamage = false
+	#How long (in seconds) a duel challenge (/pvp duel <player>) waits to be accepted before it expires.
+	# Default: 60
+	# Range: 1 ~ 3600
+	duelRequestTimeoutSeconds = 60
+	#Whether the PvP switch, the party rule and duels decide alone, even when server.properties has pvp=false.
+	#When false, pvp=false in server.properties stops all damage between players, duels included.
+	pvpOverridesServerProperty = true

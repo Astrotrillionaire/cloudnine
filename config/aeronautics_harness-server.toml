@@ -1,0 +1,4 @@
+#Maximum animals that can be attached to a hitch. Existing teams stay linked if this is reduced.
+# Default: 8
+# Range: 1 ~ 12
+max_team_size = 8

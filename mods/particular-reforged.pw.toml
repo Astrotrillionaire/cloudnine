@@ -1,13 +1,13 @@
 name = "Particular ✨ Reforged"
-filename = "particular-1.21.1-NeoForge-1.6.1.jar"
+filename = "particular-1.21.1-NeoForge-1.6.2.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "9f87c480939ebaca453ff22414e37afdd37579a1"
+hash = "41bab18ecf2ba4d78bba41959320ca1d36fb8654"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9595392
+file-id = 10023220
 project-id = 1219053

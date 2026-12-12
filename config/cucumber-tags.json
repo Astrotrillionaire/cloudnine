@@ -6,7 +6,7 @@
   "c:ingots/uranium": "null",
   "c:ingots/graphite": "null",
   "c:ingots/tin": "null",
-  "c:dusts/niter": "null",
+  "c:dusts/niter": "cgs:niter",
   "c:ingots/aluminum": "tfmg:aluminum_ingot",
   "c:ingots/iridium": "null",
   "c:dusts/saltpeter": "tfmg:nitrate_dust",

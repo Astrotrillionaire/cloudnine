@@ -1,13 +1,13 @@
 name = "Open Parties and Claims: Team Claims"
-filename = "opac-team-claims-neoforge-1.21.1-v1.5.0.jar"
+filename = "opac-team-claims-neoforge-1.21.1-v1.7.2.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "626d4f172dccedc233170d28260d0e8ee133f33e"
+hash = "5790691fa47c67c1b5ec5ef8eecb0af8675fafd0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9566847
+file-id = 10199082
 project-id = 1704256
