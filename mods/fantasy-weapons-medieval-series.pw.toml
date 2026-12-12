@@ -1,0 +1,13 @@
+name = "Fantasy Weapons (Medieval Series)"
+filename = "fantasy-weapons-1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67b91bf5a235611ea10c81d348f7bbc7c7a125d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9326164
+project-id = 1090102
